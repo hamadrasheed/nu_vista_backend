@@ -1,0 +1,6 @@
+Ubuntu 20.04.6 LTS
+Node.js = v18.20.8
+NPM = 10.8.2
+Python = 3.10
+Pip 23.2.1 
+MySql = 8.0.42
